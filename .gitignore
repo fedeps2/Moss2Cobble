@@ -41,3 +41,7 @@ repo/
 
 ### AI ###
 .claude/
+.h5i-ctx/
+
+### Reference docs (not part of the mod) ###
+version-*-Doc/
