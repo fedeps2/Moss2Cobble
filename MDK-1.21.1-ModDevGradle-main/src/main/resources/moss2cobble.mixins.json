@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.moss2cobble.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "refmap": "moss2cobble.refmap.json",
+  "mixins": [
+    "MossBlockMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

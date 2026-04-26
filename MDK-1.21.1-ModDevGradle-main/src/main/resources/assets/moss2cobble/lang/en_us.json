@@ -1,0 +1,9 @@
+{
+  "moss2cobble.configuration.title": "Moss2Cobble",
+  "moss2cobble.configuration.section.moss2cobble.moss2cobble-common.toml": "Common Settings",
+  "moss2cobble.configuration.section.moss2cobble.moss2cobble-common.toml.title": "Moss2Cobble Common Settings",
+  "moss2cobble.configuration.enabled": "Enable Mod",
+  "moss2cobble.configuration.disableVanillaMoss": "Disable Vanilla Moss Spreading",
+  "moss2cobble.configuration.additionalBlocks": "Additional Mossifiable Blocks",
+  "moss2cobble.configuration.excludedBlocks": "Exclude Vanilla Blocks"
+}
